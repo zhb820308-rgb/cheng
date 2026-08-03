@@ -1,0 +1,150 @@
+switchtolayout;
+selectall;
+delete;
+
+
+wg_width = 0.5e-6;
+wg_gap = 1.5e-6;
+wg_length = 1e-6;
+zd = 220e-9;
+dx = 20e-9;
+mode_width = 3*wg_width;
+
+wg_index = 2.8;
+bg_index = 2.093^0.5;
+
+pml_size=0.5e-6;
+design_region_x = 3e-6;
+design_region_y = 3e-6;
+
+# add input waveguide
+addrect;
+set('name','input waveguide');
+set('x min',-wg_length - design_region_x/2 - pml_size*2);         
+set('x max',-design_region_x/2);
+set('y',0);
+set('y span', wg_width); 
+set('z',0);        
+set('z span',zd);
+set('index', wg_index);
+
+# add output waveguide top
+addrect;
+set('name','output waveguide top');
+set('x min',design_region_x/2);         
+set('x max',wg_length + design_region_x/2 + pml_size*2);
+set('y',wg_gap/2 + wg_width/2);
+set('y span', wg_width); 
+set('z',0);        
+set('z span',zd);
+set('index', wg_index);    
+
+# add output waveguide bottom
+addrect;
+set('name','output waveguide bottom');
+set('x min',design_region_x/2);         
+set('x max',wg_length + design_region_x/2 + pml_size*2);
+set('y',-wg_gap/2 - wg_width/2);
+set('y span', wg_width); 
+set('z',0);        
+set('z span',zd);
+set('index', wg_index);   
+
+# add design region
+addrect;
+set('name','design region');
+set('x',0);
+set('x span',design_region_x); 
+set('y',0);
+set('y span',design_region_y);         
+set('z',0);        
+set('z span',zd);
+set('index', wg_index);   
+
+## SOURCE
+addmode;
+set('name','forward_source');
+set('direction','Forward');
+set('injection axis','x-axis');
+set('x',-wg_length - design_region_x/2);
+set('y',0);
+set('y span',mode_width);
+set('z',0);
+set('z span',3*zd);
+set('center wavelength',1.310e-6);
+set('wavelength span',0);
+set('mode selection','fundamental TE mode');
+
+## FDTD
+addfdtd;
+set('dimension','2D');
+set('index',bg_index);
+set('mesh accuracy',4);
+set('x min',-wg_length - design_region_x/2 - pml_size);
+set('x max',wg_length + design_region_x/2 + pml_size);
+set('y', 0);
+set('y span',design_region_y + pml_size*2);
+set('z',0);
+set('auto shutoff min',1e-7);
+
+## OPTIMIZATION FIELDS MONITOR IN OPTIMIZABLE REGION
+addpower;
+set('name','opt_fields');
+set('monitor type','2D Z-normal');
+set('x',0);
+set('x span',design_region_x);
+set('y',0);
+set('y span',design_region_y);
+
+## Plot monitor for all simu region
+addpower;
+set('name','plot fields');
+set('monitor type','2D Z-normal');
+set('x min',-wg_length - design_region_x/2 - pml_size);
+set('x max',wg_length + design_region_x/2 + pml_size);
+set('y', 0);
+set('y span',design_region_y + pml_size*2);
+
+## FOM FIELDS TOP
+addpower;
+set('name','fom1');
+set('monitor type','2D X-normal');
+set('x',wg_length + design_region_x/2);
+set('y',wg_gap/2 + wg_width/2);
+set('y span',mode_width);
+set('z span',3*zd);
+
+addmesh;
+set('name','fom1_mesh');
+set('override x mesh',true);
+set('override y mesh',false);
+set('dx',dx);
+set('override z mesh',false);
+set('x',wg_length + design_region_x/2);
+set('x span',2*dx);
+set('y',wg_gap/2 + wg_width/2);
+set('y span',mode_width);
+set('z', 0);
+set('z span', zd*3);
+
+## FOM FIELDS BOTTOM
+addpower;
+set('name','fom2');
+set('monitor type','2D X-normal');
+set('x',wg_length + design_region_x/2);
+set('y',-wg_gap/2 - wg_width/2);
+set('y span',mode_width);
+set('z span',3*zd);
+
+addmesh;
+set('name','fom2_mesh');
+set('override x mesh',true);
+set('override y mesh',false);
+set('dx',dx);
+set('override z mesh',false);
+set('x',wg_length + design_region_x/2);
+set('x span',2*dx);
+set('y',-wg_gap/2 - wg_width/2);
+set('y span',mode_width);
+set('z', 0);
+set('z span', zd*3);

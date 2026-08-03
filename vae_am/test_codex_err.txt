@@ -1,0 +1,4 @@
+Traceback (most recent call last):
+  File "d:\Xcheng\vae_am\test_forward.py", line 5, in <module>
+    import torch
+ModuleNotFoundError: No module named 'torch'

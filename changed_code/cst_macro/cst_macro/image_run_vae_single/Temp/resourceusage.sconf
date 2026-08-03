@@ -1,0 +1,15 @@
+FeatureKeywords:string:modeler:load:fullloading, block:type:saved:MWSSCHEM, meshline:hex:check_after_loading:default, acisinterface:removebboxcache:modeler:applytransform, meshloading:problem_class_only, modeler:boolean:add, modeler:hidfile:history_expert, modeler:hidfile:unique_ids, modeler:model:anchorpoints, modeler:picking:bwc:vertex_extra_none, modeler:load:fastloading, modeler:history:header_not_parsed, mesh:workflow:nru, mesh:workflow:srf2vol, mesh:workflow:boolean, mesh:workflow:boolean:advanced, mesh:workflow:cad2srf, mesh:workflow:cadsurf, acceleration:cpu:8, acceleration:cpudevices:1, solver:hf:fd:task:1, monitor:resultfilemap:load, monitor:resultfilemap:save, la:iterative, la:precond:pdss7, DenseInitDangerousDim, la:parallel_excitation:block, solver:hf:fd:sweep:addcheck:b, solver:hf:fd:samples:many, solver:hf:fd:sampling:linear, background:normal, boundary:expanded open:zmax, boundary:expanded open:zmin, boundary:open:ConvPML, boundary:open:isolated, boundary:unit cell:xmax, boundary:unit cell:xmin, boundary:unit cell:ymax, boundary:unit cell:ymin, lineqssolver:setting:acceleratedrestart, material:disp:eps, material:disp:modelnth, mesh:tet, mesh:tet:curved, mesh:tet:curved:1, monitor:power:1d, solver:hf:fd, solver:hf:fd:generalpurpose:tet, solver:hf:fd:order:2, solver:hf:fd:portloss, source:floquet, units:Capacitance:pF, units:Conductance:S, units:Current:A, units:Frequency:THz, units:Inductance:nH, units:Length:nm, units:Resistance:Ohm, units:Temperature:K, units:Time:ns, units:Voltage:V, solver:pp:sparameter:sensitivityanalysis, solver:pp:sparameter:basicbranch, solver:pp:sparameter:unnorm, solver:pp:sparameter:updatebalance, SMatrix:NCutoffs, DELETERESULTS:M000, DELETERESULTS:M0P0, mesh::background::boolean, TABLE:UNIT_CHECK:WRITE, TBPP::CStoreParameters::SetTableComplexTypeDefault:magdb20, TBPP::CStoreParameters::SetTablePlotTypeDefault:cartesian, lineqssolver:setting:auto, lineqssolver:setting:treecotree, visualization:mesh_view:legacy_engine
+LastWorkflowState:string:tetmesh:success
+solver_hf_tet_fd/InitialFreePhysicalInMB:int:3362
+solver_hf_tet_fd/MaxResidentSizeInMB:int:675
+solver_hf_tet_fd/MaxResidentSizeMiB:int:627
+solver_hf_tet_fd/MinFreePhysicalInMB:int:2753
+solver_pp/InitialFreePhysicalInMB:int:3348
+solver_pp/MaxResidentSizeInMB:int:43
+solver_pp/MaxResidentSizeMiB:int:22
+solver_pp/MinFreePhysicalInMB:int:3321
+tetmesh/InitialFreePhysicalInMB:int:3368
+tetmesh/MaxResidentSizeInMB:int:58
+tetmesh/MaxResidentSizeMiB:int:32
+tetmesh/MinFreePhysicalInMB:int:3337
+---

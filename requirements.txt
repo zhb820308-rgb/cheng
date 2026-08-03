@@ -1,0 +1,15 @@
+# Core VAE inference/training and evaluation dependencies
+numpy>=1.24,<3
+matplotlib>=3.7,<4
+Pillow>=9.5,<12
+torch>=2.1,<3
+
+# VAE training/evaluation and photonics optimization utilities
+scipy>=1.10,<2
+scikit-learn>=1.2,<2
+opencv-python>=4.8,<5
+autograd>=1.6,<2
+easydict>=1.10,<2
+
+# Optional notebook/runtime convenience used by some evaluation scripts
+ipython>=8.0,<10

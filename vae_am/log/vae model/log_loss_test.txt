@@ -1,0 +1,1 @@
+total_loss reconstruction_loss KL_loss prediction_loss

@@ -1,0 +1,51 @@
+# CST Studio Suite - do not commit
+CST.Studio.Suite.2025/
+
+# Large data directory - do not commit
+all_data/
+
+# PDF files
+*.pdf
+
+# DOCX files
+*.docx
+
+# CST lock files
+*.lok
+
+# Generated files
+courseware-extracted.txt
+courseware-ocr-extracted.txt
+git_push.bat
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# Logs
+*.log

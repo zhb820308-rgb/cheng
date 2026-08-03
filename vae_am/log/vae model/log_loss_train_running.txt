@@ -1,0 +1,2 @@
+total_loss reconstruction_loss KL_loss prediction_loss
+84968.83594 7296.61475 4.66812 0.77668

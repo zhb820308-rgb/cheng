@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<MetaGeometryFile version="20200202" creator="TetMesher">
+  <Components>
+    <Shape name="Components\vae_pattern:pixel_1" id="0" visible="1" material="drude_gold" line_material="">
+      <MeshGroup0D list=""/>
+      <MeshGroup1D list=""/>
+      <MeshGroup2D>
+        <Pos list=""/>
+        <Neg list="608 609 610 611 612 613 614 615 616 617 618 619 620 621 622 623 624 625 626 627 628 629 630 631 632 633 634 635 636 637 638 639 640 641 642 643 644 645 646 647 648 649 650 651 652 653 654 655 656 657 658 659 660 661 662 663 664 665 666 667 668 669 670 671 672 673 674 675 676 677 678 679 680 681 682 683 684 685 686 687 688 689 690 691 692 693 694 695 696 697 698 699 700 701 702 703 704 705 706 707 708 709 710 711 712 713 714 715"/>
+        <DS list=""/>
+      </MeshGroup2D>
+      <MeshGroup3D list="716"/>
+    </Shape>
+    <Shape name="Components\air_0:brick" id="1" visible="1" material="air_0" line_material="">
+      <MeshGroup0D list=""/>
+      <MeshGroup1D list=""/>
+      <MeshGroup2D>
+        <Pos list="587 588 589 590 591 592 593 594 595 596 608 609 610 611 612 613 614 615 616 617 618 619 620 621 622 623 624 625 626 627 628 629 630 631 632 633 634 635 636 637 638 639 640 641 642 643 644 645 646 647 648 649 650 651 652 653 654 655 656 657 658 659 660 661 662 663 664 665 666 667 668 669 670 671 672 673 674 675 676 677 678 679 680 681 682 683 684 685 686 687 688 689 690 691 692 693 694 695 696 697 698 699 700 701 702 703 704 705 706 707 708 709 710 711 712 713 714 715"/>
+        <Neg list="598 606"/>
+        <DS list=""/>
+      </MeshGroup2D>
+      <MeshGroup3D list="717 718"/>
+    </Shape>
+    <Shape name="Components\component1:solid2" id="2" visible="1" material="SiO2" line_material="">
+      <MeshGroup0D list=""/>
+      <MeshGroup1D list=""/>
+      <MeshGroup2D>
+        <Pos list="597 598 599 600 601"/>
+        <Neg list="603"/>
+        <DS list=""/>
+      </MeshGroup2D>
+      <MeshGroup3D list="719"/>
+    </Shape>
+    <Shape name="Components\component1:solid1" id="3" visible="1" material="drude_gold" line_material="">
+      <MeshGroup0D list=""/>
+      <MeshGroup1D list=""/>
+      <MeshGroup2D>
+        <Pos list="602 603 604 605 606 607"/>
+        <Neg list=""/>
+        <DS list=""/>
+      </MeshGroup2D>
+      <MeshGroup3D list="720"/>
+    </Shape>
+  </Components>
+  <Materials>
+    <Material name="PEC" priority="1">
+      <Drawstyle color="0.800000012 0.800000012 0.800000012" transparency="0" linestrength="1"/>
+    </Material>
+    <Material name="Vacuum" priority="1">
+      <Drawstyle color="0.5 0.800000012 1" transparency="0" linestrength="1"/>
+    </Material>
+    <Material name="air_0" priority="1">
+      <Drawstyle color="0.600000024 0.600000024 0.600000024" transparency="0" linestrength="1"/>
+    </Material>
+    <Material name="drude_gold" priority="1">
+      <Drawstyle color="1 1 0" transparency="0" linestrength="1"/>
+    </Material>
+    <Material name="SiO2" priority="1">
+      <Drawstyle color="0.752941012 0.752941012 0.752941012" transparency="0" linestrength="1"/>
+    </Material>
+    <Material name="$NFSMaterial$" priority="1">
+      <Drawstyle color="0 1 1" transparency="0" linestrength="1"/>
+    </Material>
+  </Materials>
+  <Groups/>
+  <SimulationDomain min="-3000 -3000 -1070.68738" max="1000 1000 1520.68738"/>
+  <MeshType type="TETRAHEDRAL"/>
+  <HexMesh>
+    <Dimensions nx="32" ny="32" nz="26"/>
+    <MeshPlanesX values="-3000 -2870.967741935483 -2741.9354838709664 -2612.903225806449 -2483.870967741932 -2354.8387096774154 -2225.8064516128989 -2096.7741935483823 -1967.7419354838655 -1838.709677419349 -1709.6774193548324 -1580.6451612903159 -1451.6129032257993 -1322.5806451612827 -1193.5483870967662 -1064.5161290322496 -935.48387096773308 -806.4516129032163 -677.41935483869986 -548.38709677418331 -419.35483870966652 -290.32258064515014 -161.29032258063327 -32.25806451611691 96.774193548399921 225.80645161291611 354.83870967743292 483.87096774194924 612.90322580646614 741.93548387098247 870.96774193549936 1000"/>
+    <MeshPlanesY values="-3000 -2870.967741935483 -2741.9354838709664 -2612.903225806449 -2483.870967741932 -2354.8387096774154 -2225.8064516128989 -2096.7741935483823 -1967.7419354838655 -1838.709677419349 -1709.6774193548324 -1580.6451612903159 -1451.6129032257993 -1322.5806451612827 -1193.5483870967662 -1064.5161290322496 -935.48387096773308 -806.4516129032163 -677.41935483869986 -548.38709677418331 -419.35483870966652 -290.32258064515014 -161.29032258063327 -32.25806451611691 96.774193548399921 225.80645161291611 354.83870967743292 483.87096774194924 612.90322580646614 741.93548387098247 870.96774193549936 1000"/>
+    <MeshPlanesZ values="-1070.6873779296875 -967.0323876953131 -863.3773974609386 -759.72240722656443 -656.06741699219015 -552.41242675781587 -448.75743652344158 -345.10244628906736 -241.44745605469308 -137.79246582031888 -34.137475585944699 69.517514648429611 173.17250488280393 276.82749511717805 380.48248535155233 484.13747558592667 587.79246582030112 691.4474560546771 795.1024462890532 898.75743652342953 1002.4124267578055 1106.067416992182 1209.7224072265578 1313.3773974609337 1417.03238769531 1520.6873779296875"/>
+  </HexMesh>
+  <UnitCell>
+    <TranslationS1 values="-2000 -0 -0"/>
+    <TranslationS2 values="-1.22464674e-13 -2000 -0"/>
+  </UnitCell>
+  <GeometryFile filename="3d.slim" type="slim" scale_factor_to_meter="1.0000000000000001e-09" subdomain_id=""/>
+</MetaGeometryFile>

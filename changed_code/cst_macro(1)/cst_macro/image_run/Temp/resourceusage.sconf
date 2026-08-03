@@ -1,0 +1,15 @@
+FeatureKeywords:string:modeler:model:anchorpoints, modeler:load:fullloading, meshloading:problem_class_only, DELETERESULTS:M000, DELETERESULTS:M0P0, mesh::background::boolean, mesh:workflow:nru, mesh:workflow:boolean, mesh:workflow:boolean:advanced, mesh:lib:blsurf, solver:hf:fd:task:1, acceleration:cpu:1, acceleration:mpi:0, lineqssolver:setting:acceleratedrestart, lineqssolver:setting:auto, lineqssolver:setting:treecotree, solver:hf:fd, monitor:resultfilemap:load, monitor:resultfilemap:save, la:iterative, la:precond:pdss5, DenseInitDangerousDim, la:parallel_excitation:block, solver:hf:fd:sweep:addcheck:b, solver:hf:fd:samples:many, background:normal, boundary:expanded open:zmax, boundary:expanded open:zmin, boundary:open:ConvPML, boundary:open:isolated, boundary:unit cell:xmax, boundary:unit cell:xmin, boundary:unit cell:ymax, boundary:unit cell:ymin, material:disp:eps, mesh:tet, mesh:tet:curved, mesh:tet:curved:1, monitor:power:1d, solver:hf:fd:generalpurpose:tet, solver:hf:fd:order:2, solver:hf:fd:portloss, source:floquet, units:Capacitance:pF, units:Conductance:S, units:Current:A, units:Frequency:THz, units:Inductance:nH, units:Length:nm, units:Resistance:Ohm, units:Temperature:Kelvin, units:Time:ns, units:Voltage:V, solver:pp:sparameter:sensitivityanalysis, solver:pp:sparameter:basicbranch, solver:pp:sparameter:unnorm, solver:pp:sparameter:updatebalance, TBPP::CStoreParameters::SetTablePlotTypeDefault:cartesian, TBPP::CStoreParameters::SetTableComplexTypeDefault:magdb20, modeler:load:fastloading
+LastWorkflowState:string:tetmesh:success
+solver_hf_tet_fd/InitialFreePhysicalInMB:int:54967
+solver_hf_tet_fd/MaxResidentSizeInMB:int:372
+solver_hf_tet_fd/MaxResidentSizeMiB:int:383
+solver_hf_tet_fd/MinFreePhysicalInMB:int:54664
+solver_pp/InitialFreePhysicalInMB:int:55064
+solver_pp/MaxResidentSizeInMB:int:25
+solver_pp/MaxResidentSizeMiB:int:8
+solver_pp/MinFreePhysicalInMB:int:55046
+tetmesh/InitialFreePhysicalInMB:int:54933
+tetmesh/MaxResidentSizeInMB:int:104
+tetmesh/MaxResidentSizeMiB:int:83
+tetmesh/MinFreePhysicalInMB:int:54933
+---

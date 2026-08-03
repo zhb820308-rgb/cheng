@@ -1,0 +1,2 @@
+running log interval is 10, batch size is 100, total training samples per batch is 9000
+initial learning rate is 0.001
