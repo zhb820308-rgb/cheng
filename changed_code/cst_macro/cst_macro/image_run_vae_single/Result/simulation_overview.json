@@ -1,5 +1,5 @@
 {
-    "date": "2026-08-03, 15:19:47, 中国标准时间",
+    "date": "2026-08-09, 15:27:08, 中国标准时间",
     "solver_runs_and_tasks": {
         "module_name": "standard simulation project",
         "solver_run": {
@@ -16,7 +16,7 @@
                 "num_dc_nodes": 0,
                 "num_gpus": 0,
                 "num_physical_cores": -1,
-                "num_threads": 48
+                "num_threads": 1024
             },
             "opt_par_run_id": 1,
             "return_code": 1,

@@ -13,22 +13,17 @@
   </SpecialMaterials>
   <SupplementalMesh/>
   <AuxGeometryFile/>
-  <AuxResultFile filename="Port3_e1(#0060)^res.axg" add_to_tree="0" default="0"/>
+  <AuxResultFile/>
   <FieldFreeNodes/>
   <SurfaceFieldCoefficients/>
   <UnitCell/>
   <SubVolume/>
   <Units/>
-  <ProjectUnits>
-    <Quantity name="length" unit="&amp;Un:m^1"/>
-    <Quantity name="frequency" unit="&amp;UT:Hz^1"/>
-    <Quantity name="time" unit="&amp;Un:s^1"/>
-    <Quantity name="temperature" unit="&amp;U:K^1"/>
-  </ProjectUnits>
+  <ProjectUnits/>
   <TimeSampling/>
   <LocalAxes/>
   <MeshViewSettings/>
-  <WaveguidePort points="" normal="0 0 0"/>
+  <WaveguidePort/>
   <ResultGroups num_steps="61" transformation="1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1" process_mesh_group="0">
     <SharedDataWith/>
     <Frame index="0" characteristic="40">

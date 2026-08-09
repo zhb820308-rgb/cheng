@@ -4,7 +4,7 @@
    "Last Problem Type": "High Frequency",
    "Last Solver Type": "HF Frequency Domain",
    "Last Solver Type Abb": "f",
-   "Mesh Cells": "4,707",
+   "Mesh Cells": "6,127",
    "Mesh Type": "Tetrahedral",
    "Modeler Unique ID": "5:image_run_vae_single.cst?af2ab8a5c4b6076d029b54db9ce1e03e?442894:numberofparameters=2::fport=zmin>fmode=1>zre=0>zim=0?fport=zmin>fmode=2>zre=0>zim=0?fport=zmax>fmode=1>zre=0>zim=0?fport=zmax>fmode=2>zre=0>zim=0::d?p",
    "ProjectVersion": "'# MWS Version: Version 2025.2 - Dec 16 2024 - ACIS 34.0.1 -",

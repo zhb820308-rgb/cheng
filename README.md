@@ -13,6 +13,10 @@
 │   ├── vae_am/                   # VAE 超表面模型、训练和评估
 │   └── WDM.py                    # 伴随法顶层入口
 ├── vae_am/                       # 可独立运行的 VAE 副本及推理工具
+├── docs/                         # 📚 项目文档
+│   ├── work-log.md               # 工作记录：做了什么
+│   ├── principles.md             # 实现原理与设计原因
+│   └── reproduction-guide.md     # 复现指导（Step-by-Step）
 ├── all_data/                     # 数据集/数据副本
 ├── binary_search/                # 原始二元搜索代码副本
 ├── 智能算法驱动的光子学设计与应用...pdf  # 课程资料
@@ -155,4 +159,7 @@ R_linear = 10 ** (Magnitude_dB / 20)
 ## 相关文档
 
 - [分析.md](分析.md)：完整架构、数据流、修改点、运行验证和 CST 复核结果；
+- [docs/work-log.md](docs/work-log.md)：工作记录，记录了从项目接手到完成的全过程；
+- [docs/principles.md](docs/principles.md)：实现原理与设计原因，详细解释每种方法的选择理由和架构决策；
+- [docs/reproduction-guide.md](docs/reproduction-guide.md)：复现指导，提供 Step-by-Step 操作步骤；
 - [.agents/skills/intelligent-photonics-design/SKILL.md](.agents/skills/intelligent-photonics-design/SKILL.md)：光子学智能算法知识库与方法说明。

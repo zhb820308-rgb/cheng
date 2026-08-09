@@ -1,122 +1,137 @@
-[15:18:38] -------- TetMesher Log --------
-[15:18:38] Build Number: 20241216; ID: 2025.2 Release from 2024-12-16 (change 1361105); Date: 2024-12-16; ACIS version: 34.0.1, SPAresabs & SPAresnor: 1e-06, 1e-10; Problem class: High Frequency
-[15:18:38] Temporary directory: "D:\Xcheng\changed_code\cst_macro\cst_macro\image_run_vae_single\Temp\1-temp.tet"
-[15:18:38] - Reading information
-[15:18:38] - Building single body
-[15:18:38] Found 128 faces.
-[15:18:38] Choosing Advanced Boolean Loop...
-[15:18:38] Volume Attributes enabled
-[15:18:38] Attaching Volume Attributes
-[15:18:38] Sorted out 3 special bodies.
-[15:18:38] Processing 3 entities.
-[15:18:38] Queue Size: 1
-[15:18:38] Combining solid component1:solid2 and solid vae_pattern:pixel_1 (Pair #1 out of 1)
-[15:18:38] Processing 2 entities.
-[15:18:38] Queue Size: 1
-[15:18:38] Adding Compound Body to solid component1:solid1 (Pair #1 out of 1)
-[15:18:38] Exiting Boolean Unite Module.
-[15:18:38] Added Compound Body (ID: 82, 55, 28) to model
-[15:18:38] Added background material (ID: 1) to model
-[15:18:38] Added waveguide port (Floquet) at Zmin (ID: 721) to model
-[15:18:38] Added waveguide port (Floquet) at Zmax (ID: 731) to model
-[15:18:38] - Storing model cells
-[15:18:39] [CADSurf] cad_add_face_multiple_periodicity_with_transformation_function
-[15:18:39] [CADSurf] fid1: 587, 588, 601, 607, fid2: 596, 593, 597, 602, 
-[15:18:39] [CADSurf] cad_add_face_multiple_periodicity_with_transformation_function
-[15:18:39] [CADSurf] fid1: 589, 590, 599, 604, fid2: 592, 591, 600, 605, 
-[15:18:39] [CADSurf] - Mesh sizes: global mesh size near to model = 2.0000000000000000e+02
-              min requested = 2.0000000000000000e+02
+[15:25:52] -------- TetMesher Log --------
+[15:25:52] Build Number: 20241216; ID: 2025.2 Release from 2024-12-16 (change 1361105); Date: 2024-12-16; ACIS version: 34.0.1, SPAresabs & SPAresnor: 1e-06, 1e-10; Problem class: High Frequency
+[15:25:52] Temporary directory: "D:\Xcheng\changed_code\cst_macro\cst_macro\image_run_vae_single\Temp\1-temp.tet"
+[15:25:52] - Reading information
+[15:25:52] - Building single body
+[15:25:52] Found 277 faces.
+[15:25:52] Choosing Advanced Boolean Loop...
+[15:25:52] Volume Attributes enabled
+[15:25:52] Attaching Volume Attributes
+[15:25:52] Sorted out 3 special bodies.
+[15:25:52] Processing 13 entities.
+[15:25:52] Queue Size: 1
+[15:25:52] Combining non-pec sheet vae_pattern:pixel_1 and non-pec sheet vae_pattern:pixel_1 (Pair #1 out of 6)
+[15:25:52] Combining unknown entity and solid vae_pattern:pixel_1 (Pair #2 out of 6)
+[15:25:52] Combining unknown entity and solid component2:solid1 (Pair #3 out of 6)
+[15:25:52] Combining non-pec sheet component1:solid2 and non-pec sheet component2:solid1 (Pair #4 out of 6)
+[15:25:52] Combining solid component1:solid1 and non-pec sheet component1:solid1 (Pair #5 out of 6)
+[15:25:52] Combining solid component1:solid2 and non-pec sheet component1:solid2 (Pair #6 out of 6)
+[15:25:52] Processing 7 entities.
+[15:25:53] Queue Size: 1
+[15:25:53] Combining Compound Body and Compound Body (Pair #1 out of 3)
+[15:25:53] Combining Compound Body and Compound Body (Pair #2 out of 3)
+[15:25:53] Adding Compound Body to Compound Body (Pair #3 out of 3)
+[15:25:53] Processing 4 entities.
+[15:25:53] Queue Size: 1
+[15:25:53] Combining Compound Body and non-pec sheet component1:solid1 (Pair #1 out of 2)
+[15:25:53] Adding Compound Body to Compound Body (Pair #2 out of 2)
+[15:25:53] Processing 2 entities.
+[15:25:53] Queue Size: 1
+[15:25:53] Adding Compound Body to Compound Body (Pair #1 out of 1)
+[15:25:53] Exiting Boolean Unite Module.
+[15:25:53] Added Compound Body (ID: 1564, 1624, 1614, 28, 1574, 1594, 55, 1584, 1604, 1009, 1658, 1654, 82) to model
+[15:25:53] Added background material (ID: 1) to model
+[15:25:53] Added waveguide port (Floquet) at Zmin (ID: 1634) to model
+[15:25:53] Added waveguide port (Floquet) at Zmax (ID: 1644) to model
+[15:25:53] An overlap has been found between solid vae_pattern:pixel_1 and solid component2:solid1. Using solid vae_pattern:pixel_1 within overlapping regions.
+[15:25:53] - Storing model cells
+[15:25:53] [CADSurf] cad_add_face_multiple_periodicity_with_transformation_function
+[15:25:53] [CADSurf] fid1: 1329, 1335, 1336, 1342, 1349, fid2: 1330, 1445, 1450, 1337, 1343, 
+[15:25:53] [CADSurf] cad_add_face_multiple_periodicity_with_transformation_function
+[15:25:53] [CADSurf] fid1: 1334, 1611, 1612, 1613, fid2: 1331, 1614, 1340, 1347, 
+[15:25:53] [CADSurf] - Mesh sizes: global mesh size near to model = 2.7187500000000000e+02
+              min requested = 2.5300967836998586e+02
               max requested = 4.9965407999999996e+02
-[15:18:39] [CADSurf] MeshGems Version: MeshGems-Core 2.15-5
-[15:18:39] [CADSurf] === Begin: PreCAD-related parameters ===
-[15:18:39] [CADSurf] == CADSurf Parameters == 
-[15:18:39] [CADSurf] meshgems_cadsurf_set_param(css, "use_precad",  "yes")
-[15:18:39] [CADSurf] Bounding box diagonal = 3.8360426008844179e+03
-[15:18:39] [CADSurf] meshgems_cadsurf_set_param(css, "remove_nano_edges",  "0")
-[15:18:39] [CADSurf] meshgems_cadsurf_set_param(css, "discard_input_topology",  "0")
-[15:18:39] [CADSurf] meshgems_cadsurf_set_param(css, "process_3d_topology",  "0")
-[15:18:39] [CADSurf] meshgems_cadsurf_set_param(css, "discard_input_2d_topology",  "0")
-[15:18:39] [CADSurf] Default periodic tolerance (1e-4*diag) = 3.8360426008844178e-01
-[15:18:39] [CADSurf] Minimum periodic tolerance = 1.0000000000000001e-05
-[15:18:39] [CADSurf] Setting it to max( 1.0000000000000001e-05, 3.8360426008844178e-01 )
-[15:18:39] [CADSurf] meshgems_cadsurf_set_param(css, "periodic_tolerance",  "0.38360426008844178")
-[15:18:39] [CADSurf] meshgems_cadsurf_set_param(css, "remove_duplicate_cad_faces",  "0")
-[15:18:39] [CADSurf] meshgems_cadsurf_set_param(css, "remove_tiny_uv_edges",  "0")
-[15:18:39] [CADSurf] === End: PreCAD-related parameters ===
-[15:18:39] [CADSurf] ==
-[15:18:39] [CADSurf] == CADSurf Parameters == 
-[15:18:39] [CADSurf] meshgems_cadsurf_set_param(css, "verbose",  "3")
-[15:18:39] [CADSurf] meshgems_cadsurf_set_param(css, "geometric_size_mode",  "local")
-[15:18:39] [CADSurf] meshgems_cadsurf_set_param(css, "physical_size_mode",  "local")
-[15:18:39] [CADSurf] 	 Max user size    = 4.9965407999999996e+02
-[15:18:39] [CADSurf] 	 Surface mesh size modification factor  = 1.0000000000000000e+00
-[15:18:39] [CADSurf] 	 Global size near = 2.0000000000000000e+02
-[15:18:39] [CADSurf] 	 Global size far  = 4.9965408000000002e+02
-[15:18:39] [CADSurf] 	 Upper size bound = 4.9965408000000002e+02
-[15:18:39] [CADSurf] meshgems_cadsurf_set_param(css, "max_size",  "499.65408000000002")
-[15:18:39] [CADSurf] 	Calculating min. mesh size for CADSurf...
-[15:18:39] [CADSurf] 	Diagonal of model + background box: 3.8360426008844179e+03
-[15:18:39] [CADSurf] 	Min. mesh size by diagonal (1e-3 x diagonal): 3.8360426008844177e+00
-[15:18:39] [CADSurf] 	Diagonal of model: 2.8640006983239373e+03
-[15:18:39] [CADSurf] 	Min. mesh size of model: 2.0000000000000000e+02
-[15:18:39] [CADSurf] 	Max. cell defined by user (near to model): 2.0000000000000000e+02
-[15:18:39] [CADSurf] 	Min. cell defined by user: 0.0000000000000000e+00
-[15:18:39] [CADSurf] 	Min. cell used for calculation: 2.0000000000000000e+00
-[15:18:39] [CADSurf] 	Note: min. mesh size by diagonal is too large, consider using (0.01 x max. cell = 2.0000000000000000e+00)
-[15:18:39] [CADSurf] Geometric refinement uses "min_size" setting.
-[15:18:39] [CADSurf] CADSurf "min_size" is set to min. cell: 2.0000000000000000e+00
-[15:18:39] [CADSurf] meshgems_cadsurf_set_param(css, "min_size",  "2")
-[15:18:39] [CADSurf] meshgems_cadsurf_set_param(css, "max_number_of_points_per_patch",  "0")
-[15:18:39] [CADSurf] meshgems_cadsurf_set_param(css, "element_generation",  "local")
-[15:18:39] [CADSurf] Setting Triangle as default element type
-[15:18:39] [CADSurf] meshgems_cadsurf_set_param(css, "gradation",  "2")
-[15:18:39] [CADSurf] meshgems_cadsurf_set_param(css, "volume_gradation",  "2")
-[15:18:39] [CADSurf] meshgems_cadsurf_set_param(css, "patch_independent",  "0")
-[15:18:39] [CADSurf] meshgems_cadsurf_set_param(css, "remove_tiny_edges",  "0")
-[15:18:39] [CADSurf] meshgems_cadsurf_set_param(css, "optimise_tiny_edges",  "0")
-[15:18:39] [CADSurf] meshgems_cadsurf_set_param(css, "tiny_edge_respect_geometry",  "1")
-[15:18:39] [CADSurf] meshgems_cadsurf_set_param(css, "CheckWellDefined",  "8")
-[15:18:39] [CADSurf] meshgems_cadsurf_set_param(css, "anisotropic",  "1")
-[15:18:39] [CADSurf] meshgems_cadsurf_set_param(css, "anisotropic_ratio",  "5")
-[15:18:39] [CADSurf] meshgems_cadsurf_set_param(css, "correct_surface_intersections",  "1")
-[15:18:39] [CADSurf] meshgems_cadsurf_set_param(css, "intersection_processing_max_cost",  "15")
-[15:18:39] [CADSurf] ==
-[15:18:41] [CADSurf] Status: OK
-[15:18:41] [CADSurf] Number of intersecting edges: 0, total edge count: 504
-[15:18:41] [CADSurf] Number of intersecting faces: 0
-[15:18:41] [CADSurf] - Mesh stats: N=757, E=504, T=1620, Q=0
-[15:18:41] [CADSurf] Testing watertightness
-[15:18:41] [CADSurf] - OK
-[15:18:41] Final surface mesh intersection check
-[15:18:41] - surface mesh is free from self-intersections
-[15:18:41] - OK
-[15:18:41] Creating volume mesh from surface mesh
-[15:18:41] [SrfToVol] Running CVM
-[15:18:41] [SrfToVol] Surface to volume mesh: verifying input data
-[15:18:41] [SrfToVol] 
-[15:18:41] [SrfToVol] Generate volume mesh for 5 subdomains using 8 threads 
+[15:25:53] [CADSurf] MeshGems Version: MeshGems-Core 2.15-5
+[15:25:53] [CADSurf] === Begin: PreCAD-related parameters ===
+[15:25:53] [CADSurf] == CADSurf Parameters == 
+[15:25:53] [CADSurf] meshgems_cadsurf_set_param(css, "use_precad",  "yes")
+[15:25:53] [CADSurf] Bounding box diagonal = 4.4539660507013405e+03
+[15:25:53] [CADSurf] meshgems_cadsurf_set_param(css, "remove_nano_edges",  "0")
+[15:25:53] [CADSurf] meshgems_cadsurf_set_param(css, "discard_input_topology",  "0")
+[15:25:53] [CADSurf] meshgems_cadsurf_set_param(css, "process_3d_topology",  "0")
+[15:25:53] [CADSurf] meshgems_cadsurf_set_param(css, "discard_input_2d_topology",  "0")
+[15:25:53] [CADSurf] Default periodic tolerance (1e-4*diag) = 4.4539660507013407e-01
+[15:25:53] [CADSurf] Minimum periodic tolerance = 1.0000000000000001e-05
+[15:25:53] [CADSurf] Setting it to max( 1.0000000000000001e-05, 4.4539660507013407e-01 )
+[15:25:53] [CADSurf] meshgems_cadsurf_set_param(css, "periodic_tolerance",  "0.44539660507013407")
+[15:25:53] [CADSurf] meshgems_cadsurf_set_param(css, "remove_duplicate_cad_faces",  "0")
+[15:25:53] [CADSurf] meshgems_cadsurf_set_param(css, "remove_tiny_uv_edges",  "0")
+[15:25:53] [CADSurf] === End: PreCAD-related parameters ===
+[15:25:53] [CADSurf] ==
+[15:25:53] [CADSurf] == CADSurf Parameters == 
+[15:25:53] [CADSurf] meshgems_cadsurf_set_param(css, "verbose",  "3")
+[15:25:53] [CADSurf] meshgems_cadsurf_set_param(css, "geometric_size_mode",  "local")
+[15:25:53] [CADSurf] meshgems_cadsurf_set_param(css, "physical_size_mode",  "local")
+[15:25:53] [CADSurf] 	 Max user size    = 4.9965407999999996e+02
+[15:25:53] [CADSurf] 	 Surface mesh size modification factor  = 1.0000000000000000e+00
+[15:25:53] [CADSurf] 	 Global size near = 2.7187500000000000e+02
+[15:25:53] [CADSurf] 	 Global size far  = 4.9965408000000002e+02
+[15:25:53] [CADSurf] 	 Upper size bound = 4.9965408000000002e+02
+[15:25:53] [CADSurf] meshgems_cadsurf_set_param(css, "max_size",  "499.65408000000002")
+[15:25:53] [CADSurf] 	Calculating min. mesh size for CADSurf...
+[15:25:53] [CADSurf] 	Diagonal of model + background box: 4.4539660507013405e+03
+[15:25:53] [CADSurf] 	Min. mesh size by diagonal (1e-3 x diagonal): 4.4539660507013403e+00
+[15:25:53] [CADSurf] 	Diagonal of model: 3.7658519122504008e+03
+[15:25:53] [CADSurf] 	Min. mesh size of model: 2.5300967836998586e+02
+[15:25:53] [CADSurf] 	Max. cell defined by user (near to model): 2.7187500000000000e+02
+[15:25:53] [CADSurf] 	Min. cell defined by user: 0.0000000000000000e+00
+[15:25:53] [CADSurf] 	Min. cell used for calculation: 2.7187500000000000e+00
+[15:25:53] [CADSurf] 	Note: min. mesh size by diagonal is too large, consider using (0.01 x max. cell = 2.7187500000000000e+00)
+[15:25:53] [CADSurf] Geometric refinement uses "min_size" setting.
+[15:25:53] [CADSurf] CADSurf "min_size" is set to min. cell: 2.7187500000000000e+00
+[15:25:53] [CADSurf] meshgems_cadsurf_set_param(css, "min_size",  "2.71875")
+[15:25:53] [CADSurf] meshgems_cadsurf_set_param(css, "max_number_of_points_per_patch",  "0")
+[15:25:53] [CADSurf] meshgems_cadsurf_set_param(css, "element_generation",  "local")
+[15:25:53] [CADSurf] Setting Triangle as default element type
+[15:25:53] [CADSurf] meshgems_cadsurf_set_param(css, "gradation",  "2")
+[15:25:53] [CADSurf] meshgems_cadsurf_set_param(css, "volume_gradation",  "2")
+[15:25:53] [CADSurf] meshgems_cadsurf_set_param(css, "patch_independent",  "0")
+[15:25:53] [CADSurf] meshgems_cadsurf_set_param(css, "remove_tiny_edges",  "0")
+[15:25:53] [CADSurf] meshgems_cadsurf_set_param(css, "optimise_tiny_edges",  "0")
+[15:25:53] [CADSurf] meshgems_cadsurf_set_param(css, "tiny_edge_respect_geometry",  "1")
+[15:25:53] [CADSurf] meshgems_cadsurf_set_param(css, "CheckWellDefined",  "8")
+[15:25:53] [CADSurf] meshgems_cadsurf_set_param(css, "anisotropic",  "1")
+[15:25:53] [CADSurf] meshgems_cadsurf_set_param(css, "anisotropic_ratio",  "5")
+[15:25:53] [CADSurf] meshgems_cadsurf_set_param(css, "correct_surface_intersections",  "1")
+[15:25:53] [CADSurf] meshgems_cadsurf_set_param(css, "intersection_processing_max_cost",  "15")
+[15:25:53] [CADSurf] ==
+[15:25:54] [CADSurf] Status: OK
+[15:25:54] [CADSurf] Number of intersecting edges: 0, total edge count: 961
+[15:25:54] [CADSurf] Number of intersecting faces: 0
+[15:25:54] [CADSurf] - Mesh stats: N=955, E=961, T=2217, Q=0
+[15:25:54] [CADSurf] Testing watertightness
+[15:25:54] [CADSurf] - OK
+[15:25:54] Final surface mesh intersection check
+[15:25:54] - surface mesh is free from self-intersections
+[15:25:54] - OK
+[15:25:54] Creating volume mesh from surface mesh
+[15:25:54] [SrfToVol] Running CVM
+[15:25:54] [SrfToVol] Surface to volume mesh: verifying input data
+[15:25:54] [SrfToVol] 
+[15:25:54] [SrfToVol] Generate volume mesh for 10 subdomains using 8 threads 
  
-[15:18:42] [SrfToVol] Assembling volume mesh
-[15:18:42] [SrfToVol] Volume mesh generated - Status = ok
-[15:18:42] [SrfToVol] - Volume mesh stats: Nb nodes = 958, Nb edges = 504, Nb surface elements = 1620, Nb tets = 4707
-[15:18:42] Creating mesh topology.
-[15:18:42] Using mesh topology.
-[15:18:42] Writing ACIS sat.tet file because UIDs may have changed.
-[15:18:42] Using generalized mesh output routines.
-[15:18:42] Writing Bc file
-[15:18:42] Running model geometry simplification... 
-[15:18:42] Model geometry simplification: 0 seconds
-[15:18:42] Writing topot.tet...
-[15:18:42] Done (topot.tet)
-[15:18:42] Writing moegeom.tet ...
-[15:18:42] Done (moegeom.tet) 
-[15:18:42] Writing gex file for volume mesh
-[15:18:42] Creating volume mesh from surface mesh - done
-[15:18:42] Mesh curving:
-[15:18:42]     available cores:   8
-[15:18:42]     number of threads: 8
-[15:18:42] 
+[15:25:54] [SrfToVol] Assembling volume mesh
+[15:25:54] [SrfToVol] Volume mesh generated - Status = ok
+[15:25:54] [SrfToVol] - Volume mesh stats: Nb nodes = 1230, Nb edges = 961, Nb surface elements = 2217, Nb tets = 6127
+[15:25:54] Creating mesh topology.
+[15:25:54] Using mesh topology.
+[15:25:54] Writing ACIS sat.tet file because UIDs may have changed.
+[15:25:54] Using generalized mesh output routines.
+[15:25:54] Writing Bc file
+[15:25:54] Running model geometry simplification... 
+[15:25:54] Model geometry simplification: 0 seconds
+[15:25:54] Writing topot.tet...
+[15:25:54] Done (topot.tet)
+[15:25:54] Writing moegeom.tet ...
+[15:25:54] Done (moegeom.tet) 
+[15:25:54] Writing gex file for volume mesh
+[15:25:54] Creating volume mesh from surface mesh - done
+[15:25:54] Mesh curving:
+[15:25:54]     available cores:   8
+[15:25:54]     number of threads: 8
+[15:25:54] 
 #### Feedback Report Begins ####
 #### Feedback Report Ends ####
 
-[15:18:42] Done
+[15:25:54] Done

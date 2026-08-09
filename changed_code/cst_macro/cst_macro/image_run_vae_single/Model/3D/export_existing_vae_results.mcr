@@ -1,7 +1,11 @@
 ' Export the four CST TE/TM S-parameter results from the active completed run.
 Option Explicit
 
-Private Const OUTPUT_DIRECTORY As String = "D:\Xcheng\cst_results\design_01\"
+Private Const CANDIDATE_BATCH As String = "batch_03"
+Private Const CANDIDATE_ID As String = "05"
+
+
+Private Const OUTPUT_DIRECTORY As String = "D:\Xcheng\cst_results\inverse_100_" & CANDIDATE_BATCH & "_design_" & CANDIDATE_ID & "\"
 
 Sub Main()
     On Error GoTo ExportFailure
@@ -27,10 +31,10 @@ Private Sub ExportPowerSpectrum(ByVal dataType As String, ByVal outputPath As St
     Dim imaginaryPart As Double
 
     Select Case dataType
-        Case "Sxx": resultTreePath = "1D Results\S-Parameters\SZmaxTE(0,0),ZmaxTE(0,0)"
-        Case "Sxy": resultTreePath = "1D Results\S-Parameters\SZmaxTE(0,0),ZmaxTM(0,0)"
-        Case "Syx": resultTreePath = "1D Results\S-Parameters\SZmaxTM(0,0),ZmaxTE(0,0)"
-        Case "Syy": resultTreePath = "1D Results\S-Parameters\SZmaxTM(0,0),ZmaxTM(0,0)"
+        Case "Sxx": resultTreePath = "1D Results\S-Parameters\SZmax(1),Zmax(1)"
+        Case "Sxy": resultTreePath = "1D Results\S-Parameters\SZmax(1),Zmax(2)"
+        Case "Syx": resultTreePath = "1D Results\S-Parameters\SZmax(2),Zmax(1)"
+        Case "Syy": resultTreePath = "1D Results\S-Parameters\SZmax(2),Zmax(2)"
         Case Else: Err.Raise vbObjectError + 1, , "Unsupported S-parameter: " & dataType
     End Select
 

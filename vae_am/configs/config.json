@@ -6,7 +6,8 @@
   "learning_rate_gamma": 0.2,
   "early_stopping_count": 20,
   "log_interval": 10,
-  "train_dir": "E:\\za\\Course\\DL_data\\all_data\\train",
-  "test_dir": "E:\\za\\Course\\DL_data\\all_data\\test",
-  "save_dir": "E:\\za\\Course\\vae_am\\log"
+  "train_dir": "D:\\Xcheng\\all_data\\all_data\\train",
+  "test_dir": "D:\\Xcheng\\all_data\\all_data\\test",
+  "save_dir": "D:\\Xcheng\\vae_am\\log"
+
 }

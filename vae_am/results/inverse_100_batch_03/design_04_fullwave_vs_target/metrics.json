@@ -1,0 +1,31 @@
+{
+  "source": "CST full-wave simulation",
+  "target": "D:\\Xcheng\\vae_am\\results\\inverse_100_batch_03\\target_spectrum.csv",
+  "frequency_thz": {
+    "start": 40.0,
+    "stop": 100.0,
+    "points": 61
+  },
+  "input_units": {
+    "Rxx": "linear",
+    "Ryy": "linear",
+    "Rxy": "linear"
+  },
+  "mae": {
+    "Rxx": 0.1160053658002527,
+    "Ryy": 0.10591989658793399,
+    "Rxy": 0.1401530564457688,
+    "overall": 0.12069277294465183
+  },
+  "rmse": {
+    "Rxx": 0.17203366360955866,
+    "Ryy": 0.14986300468820002,
+    "Rxy": 0.18452498823013408,
+    "overall": 0.16941465193466726
+  },
+  "max_absolute_error": {
+    "Rxx": 0.4975576755954083,
+    "Ryy": 0.5474750567868449,
+    "Rxy": 0.5422295896977355
+  }
+}

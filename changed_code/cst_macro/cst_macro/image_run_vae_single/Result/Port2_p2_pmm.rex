@@ -5,7 +5,7 @@
   <ResultDataType vector="1" complex="0" timedomain="0" frequencymap="1"/>
   <SimulationDomain min="0 0 0" max="0 0 0"/>
   <PlotSettings Plot="1" ignore_symmetry="0" deformation="0" enforce_culling="0" integer_values="0" combine="CombineNone" default_arrow_type="ARROWS" default_scaling="NONE">
-    <Plane normal="0 0 1" distance="1520.68738"/>
+    <Plane normal="0 0 1" distance="1320.68738"/>
   </PlotSettings>
   <Source type="SOLVER"/>
   <SpecialMaterials>
